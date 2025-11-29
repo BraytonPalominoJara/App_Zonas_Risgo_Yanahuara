@@ -1,0 +1,51 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#FFF9FBFC">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvTipo"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:text="Tipo de incidente"
+            android:layout_marginBottom="8dp" />
+
+        <ImageView
+            android:id="@+id/imgFoto"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/bg_card"
+            android:layout_marginBottom="12dp"
+            android:src="@drawable/placeholder_image" />
+
+        <TextView
+            android:id="@+id/tvFechaHora"
+            android:text="Fecha y hora"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvUbicacion"
+            android:text="Ubicación"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvSeveridad"
+            android:text="Severidad"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvDescripcion"
+            android:text="Descripción del incidente"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="10dp"
+            android:lineSpacingExtra="4dp" />
+
+    </LinearLayout>
+</ScrollView>

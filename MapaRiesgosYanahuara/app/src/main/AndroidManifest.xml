@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permisos necesarios -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+
+        android:icon="@mipmap/ic_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MapaRiesgosYanahuara"
+        tools:targetApi="31">
+
+        <!-- API Key de Google Maps -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyDPRaXsk4c6TRaI9h_0uqwHdEF0Hm4PQLE" />
+
+        <!-- Pantalla de inicio (Login) -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Registro de usuarios -->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="true" />
+
+        <!-- Pantalla principal con el mapa -->
+        <activity
+            android:name=".MapsActivity"
+            android:exported="true" />
+
+        <!-- Registro de incidentes -->
+        <activity
+            android:name=".RegistroIncidenteActivity"
+            android:exported="true" />
+
+        <!-- Lista de reportes -->
+        <activity
+            android:name=".ReportesActivity"
+            android:exported="true" />
+
+        <!-- Detalle de reporte -->
+        <activity
+            android:name=".DetalleReporteActivity"
+            android:exported="true" />
+
+        <!-- Contactos de emergencia -->
+        <activity
+            android:name=".ContactosActivity"
+            android:exported="true" />
+
+        <!-- Sección de ayuda -->
+        <activity
+            android:name=".AyudaActivity"
+            android:exported="true" />
+
+        <!-- Debug o pruebas internas -->
+        <activity
+            android:name=".DebugActivity"
+            android:exported="false" />
+
+        <!-- Actividad auxiliar o principal del sistema -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
+

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "8965425361",
+    "project_id": "mapariesgosyanahuara",
+    "storage_bucket": "mapariesgosyanahuara.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:8965425361:android:d8c945ecd76efa10491df0",
+        "android_client_info": {
+          "package_name": "com.example.mapariesgosyanahuara"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMtw2kkFGlUHyv2reKVi7SJGCPtJ1N4XM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

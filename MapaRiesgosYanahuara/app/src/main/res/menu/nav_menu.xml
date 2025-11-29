@@ -1,0 +1,29 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_registrar"
+            android:title="Registrar reporte"
+            android:icon="@drawable/ic_add" />
+
+        <item
+            android:id="@+id/nav_reportes"
+            android:title="Reportes de incidentes"
+            android:icon="@drawable/ic_list" />
+
+        <item
+            android:id="@+id/nav_contactos"
+            android:title="Contacto de emergencia"
+            android:icon="@drawable/ic_phone" />
+
+        <item
+            android:id="@+id/nav_ayuda"
+            android:title="Ayuda (YouTube)"
+            android:icon="@drawable/ic_help" />
+
+        <item
+            android:id="@+id/nav_cerrar"
+            android:title="Cerrar sesión"
+            android:icon="@drawable/ic_logout" />
+    </group>
+</menu>
